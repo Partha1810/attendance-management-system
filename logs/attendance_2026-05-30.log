@@ -1,0 +1,15 @@
+[2026-05-30 16:00:30] [INFO] Capturing face samples for 'Partha'. Look at the camera.
+[2026-05-30 16:00:30] [INFO] Press SPACE to capture a sample. Need 5 samples. Press Q to quit.
+[2026-05-30 16:00:45] [INFO] Sample 1/5 captured.
+[2026-05-30 16:00:49] [INFO] Sample 2/5 captured.
+[2026-05-30 16:00:53] [INFO] Sample 3/5 captured.
+[2026-05-30 16:00:56] [INFO] Sample 4/5 captured.
+[2026-05-30 16:01:03] [INFO] Sample 5/5 captured.
+[2026-05-30 16:01:03] [INFO] Student 'Partha' registered successfully. Data saved to face_data\Partha\encoding.pkl
+[2026-05-30 16:01:17] [INFO] Loading known faces from 'face_data/' directory...
+[2026-05-30 16:01:17] [DEBUG] Loaded encoding for: Partha
+[2026-05-30 16:01:17] [INFO] Loaded 1 registered student(s): ['Partha']
+[2026-05-30 16:01:18] [INFO] Webcam started. Press 'q' to quit, 'r' to view today's report.
+[2026-05-30 16:01:19] [INFO] Attendance recorded for 'Partha' | ID: 6a1abc772b1f5b383e998af3
+[2026-05-30 16:01:19] [INFO] Attendance marked for: Partha
+[2026-05-30 16:01:38] [INFO] Attendance session ended.
